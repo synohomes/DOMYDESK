@@ -98,10 +98,10 @@
     "enabled": true
   },
   {
-    "id": "DMD-Folders",
-    "name": "DMD-Folders",
+    "id": "DMD-Folder",
+    "name": "DMD-Folder",
     "description": "🆓🔄 Naviguer, modifier, supprimer, ajouter, déplacer voici ce que vous pourrez faire dans votre dossier personnel Domydesk.",
-    "version": "1.3.2",    "author": "🧰⚡ SynoHomes",
+    "version": "1.2.6",    "author": "🧰⚡ SynoHomes",
     "category": "Productivite",
 	"avatar": "https://github.com/synohomes/DMD-modules/blob/main/dmdfolder.png",
     "download_url": "https://github.com/synohomes/DMD-modules/raw/refs/heads/main/DMD-Folder.zip",
