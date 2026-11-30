@@ -1,11 +1,11 @@
 [
 {
-    "titre": "Mise à jour pour modules",
-    "soustitre": "Aucune mise à jour pour le moment",
-    "date": "Septembre 2026",
+    "titre": "Module 3DPRINT",
+    "soustitre": "Mise à jour du module 3DPRINT. Mise à jour sur le visuel",
+    "date": "Novembre 2026",
     "update": "Module",
-    "description": "Mise à jour du module ToDoList au niveau de son affichage non responsive, suppression de l'exportation PDF.",
-    "url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/dmd-ticketing_1.2.222.zip"        
+    "description": "Mise à jour du module 3DPRINT. Mise à jour sur le visuel.",
+    "url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/dmd-3dprintv124.zip"        
 },
     {
     "titre": "Mise à jour pour modules2",
