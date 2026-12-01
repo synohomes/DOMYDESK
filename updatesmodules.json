@@ -1,19 +1,19 @@
 [
 {
-    "titre": "Module 3DPRINT",
-    "soustitre": "Mise à jour du module 3DPRINT. Mise à jour sur le visuel",
-    "date": "Novembre 2026",
+    "titre": "Module Infra-IT",
+    "soustitre": "Refonte visuelle, mise en place le système d'exportation et d'importation d'infra et possibilité de partager une infra avec une membre qui a le module.",
+    "date": "Décembre 2026",
     "update": "Module",
-    "description": "Mise à jour du module 3DPRINT. Mise à jour sur le visuel.",
-    "url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/dmd-3dprintv124.zip"        
+    "description": "Mise à jour du module INFRA-IT. Mise à jour sur le visuel.",
+    "url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/DMD-Infra-IT12261132.zip"        
 },
     {
     "titre": "Module 3DPRINT",
     "soustitre": "Mise à jour du module 3DPRINT. Mise à jour sur le visuel",
-    "date": "Novembre 2026",
+    "date": "Décembre 2026",
     "update": "Module",
     "description": "Mise à jour du module 3DPRINT. Mise à jour sur le visuel.",
-    "url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/dmd-3dprintv124.zip"        
+    "url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/dmd-3dprint12261132.zip"        
 }
 ]
 
