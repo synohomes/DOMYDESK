@@ -3,8 +3,8 @@
     {
         "titre": "Migration 1226",
         "soustitre": "Outil de migration automatique pour les utilisateurs de DMD-Agent",
-        "date": "2026-08-09",
-        "update": "1.2.1-test",
+        "date": "2026-12-07",
+        "update": "1226",
         "description": "Ceci est une mise à jour principalement pour les utilisateurs du système parc informatique DMD-Agent, cette mise à jour permet de centraliser dans le dossier admin tous les dossiers et fichiers qui sont en rapport à l'agent DmD.",
         "download_url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/domydesk2.zip"
     }
