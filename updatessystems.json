@@ -6,7 +6,7 @@
         "date": "2026-12-07",
         "update": "1226",
         "description": "Ceci est une mise à jour principalement pour les utilisateurs du système parc informatique DMD-Agent, cette mise à jour permet de centraliser dans le dossier admin tous les dossiers et fichiers qui sont en rapport à l'agent DmD.",
-        "download_url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/domydesk2.zip"
+        "download_url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/migration-dmd-1226.zip"
     }
 ]
 
