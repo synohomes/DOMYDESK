@@ -5,7 +5,7 @@
         "soustitre": "Outil de migration automatique pour les utilisateurs de DMD-Agent",
         "date": "2026-12-07",
         "update": "1226",
-        "description": "Ceci est une mise à jour principalement pour les utilisateurs du système parc informatique DMD-Agent, cette mise à jour permet de centraliser dans le dossier admin tous les dossiers et fichiers qui sont en rapport à l'agent DmD.",
+        "description": "Sauvegarde complète téléchargeable, validation des risques, migration automatique DMD-Agent phases 1 et 2, suivi détaillé, bilan et rapport PDF. DoMyDesk 1.2.0 et DMD-Agent 1.4.0 inchangés.",
         "download_url": "https://github.com/synohomes/DMD-Updates/raw/refs/heads/main/migration-dmd-1226.zip"
     }
 ]
