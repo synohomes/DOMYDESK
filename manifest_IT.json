@@ -2,7 +2,6 @@
   "schema": 1,
   "modules": [
     {"id": "DMD-Infra-IT", "kind": "infra"},
-    
     {"id": "dmd-ticketing", "kind": "export"}
   ]
 }
