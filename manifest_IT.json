@@ -7,6 +7,7 @@
     {"id": "DMD-Sentinel", "kind": "export"},
     {"id": "DMD-Proxmox", "kind": "export"},
     {"id": "DMD-RemoteAgent", "kind": "export"},
+     {"id": "dmd-nas", "kind": "export"},
     {"id": "DMD-Ha.V2", "kind": "export"},
     {"id": "DMD-Ecosystem", "kind": "export"},
     {"id": "dmd-ticketing", "kind": "export"}
